@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-airflow-dagster-doctor
+      name: "dsh-airflow-dagster-doctor"
